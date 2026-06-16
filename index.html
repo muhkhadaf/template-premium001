@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Digital - Sarah & Ahmad</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-poppins bg-gradient-light-blue">
+
+    <!-- Section 1: Header/Cover -->
+    <section id="cover" class="header-texture min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        <!-- Pillar Frame -->
+        <img src="SVG/pillar.png" alt="Pillar Frame" class="absolute top-1/2 left-1/2 w-full max-w-none h-auto z-20 pointer-events-none opacity-95" style="transform: translate(-50%, -15%) scale(1.7);">
+        
+        <div class="text-center z-10 px-4 relative -top-30" data-aos="fade-up" data-aos-duration="1000">
+            <p class="text-[#5A7E96] text-lg md:text-xl mb-6 font-light">THE WEDDING OF </p>
+            
+            <div class="relative mx-auto mb-6 w-52 sm:w-60 md:w-72 h-72 sm:h-80 md:h-[26rem] rounded-full overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.3)]">
+                <div class="absolute inset-2 rounded-full border-2 border-white z-10 pointer-events-none"></div>
+                <img src="SVG/fotocover.jpg" alt="Foto Pasangan" class="w-full h-full object-cover">
+            </div>
+
+            <h1 class="font-dancing text-2xl md:text-3xl text-[#5A7E96] mb-4">Sarah & Ahmad</h1>
+            <p class="text-[#5A7E96] text-[10px] md:text-xs mb-4 font-light">Kepada Bapak/Ibu/Saudara/I</p>
+            <p class="text-[#5A7E96] text-[10px] md:text-xs font-medium">Nama Tamu</p>
+            <div class="mt-8">
+                <button onclick="openInvitation()" class="open-button bg-[#5A7E96] hover:bg-[#43647A] text-white px-8 py-3 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-scroll mr-2"></i>Buka Undangan
+                </button>
+            </div>
+        </div>
+        
+        <!-- Bottom Flower Ornament -->
+        <div class="absolute bottom-0 left-0 w-full z-30 pointer-events-none">
+            <img src="SVG/bungabawah.png" alt="Bunga Bawah" class="w-full h-auto">
+            <img src="SVG/tengahbawah.png" alt="Ornamen Tengah Bawah" class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/4 w-3/4 sm:w-1/2 md:w-2/5 h-auto z-40">
+        </div>
+    </section>
+
+    <!-- Section 2: Greeting dengan Foto & Teks -->
+    <section id="greeting" class="header-texture min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        
+        <!-- Pohon Ornament Background -->
+        <img src="SVG/pohonornament.png" alt="Pohon Background" class="absolute top-0 left-1/2 w-full max-w-none h-auto z-10 pointer-events-none opacity-90" style="transform: translateX(-50%) scale(2); transform-origin: top center;">
+        
+        <!-- Pillar Frame -->
+        <img src="SVG/pillar.png" alt="Pillar Frame" class="absolute top-1/2 left-1/2 w-full max-w-none h-auto z-20 pointer-events-none opacity-95" style="transform: translate(-50%, -15%) scale(1.7);">
+        
+        <div class="text-center z-10 px-4 relative -top-30" data-aos="fade-up" data-aos-duration="1000">
+            <p class="text-[#5A7E96] text-sm md:text-base mb-6 font-medium tracking-widest uppercase">THE WEDDING OF</p>
+            
+            <div class="flex flex-col items-center justify-center my-8">
+                <h1 class="font-dancing text-6xl md:text-8xl text-[#5A7E96] leading-none mb-2">Ridwan</h1>
+                <span class="font-dancing text-4xl md:text-5xl text-[#5A7E96] my-2">&</span>
+                <h1 class="font-dancing text-6xl md:text-8xl text-[#5A7E96] leading-none mt-2">Riska</h1>
+            </div>
+
+            <p class="text-[#5A7E96] text-xl md:text-2xl font-serif tracking-widest mb-8">10.05.2026</p>
+            
+            <button class="bg-[#5A7E96] hover:bg-[#43647A] text-white px-8 py-2.5 rounded-full text-sm md:text-base transition-all duration-300 shadow-md">
+                Save The Date
+            </button>
+        </div>
+        
+        <!-- Bottom Flower Ornament -->
+        <div class="absolute bottom-0 left-0 w-full z-30 pointer-events-none">
+            <img src="SVG/bungabawah.png" alt="Bunga Bawah" class="w-full h-auto">
+            <img src="SVG/tengahbawah.png" alt="Ornamen Tengah Bawah" class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/4 w-3/4 sm:w-1/2 md:w-2/5 h-auto z-40">
+        </div>
+    </section>
+
+    <!-- Section Ayat -->
+    <section id="ayat" class="bg-[#5A7E96] py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6 text-center z-10 relative" data-aos="fade-up" data-aos-duration="1000">
+            <!-- Foto Pasangan -->
+            <div class="relative mx-auto w-full max-w-sm md:max-w-md h-56 sm:h-64 md:h-80 rounded-[2rem] overflow-hidden shadow-2xl mb-10">
+                <img src="SVG/fotocover.jpg" alt="Foto Pasangan" class="w-full h-full object-cover object-center">
+            </div>
+            
+            <!-- Teks Ayat -->
+            <p class="text-white text-sm sm:text-base md:text-lg leading-relaxed font-serif mb-6 px-2 sm:px-8 md:px-12">
+                "Dan diantara tanda-tanda kekuasaanNya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikanNya diantaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir."
+            </p>
+            
+            <p class="text-white text-sm sm:text-base md:text-lg font-bold font-serif">
+                (Qs. Ar. Rum (30) : 21)
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 3: Mempelai -->
+    <section id="couple" class="relative min-h-screen py-20 overflow-hidden">
+        <!-- Background elements from greeting/cover -->
+        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        <img src="SVG/pohonornament.png" alt="Pohon Background" class="absolute bottom-0 left-1/2 w-full max-w-none h-auto z-0 pointer-events-none opacity-90" style="transform: translateX(-50%) scale(2); transform-origin: bottom center;">
+        
+        <!-- Top floral ornament pointing downwards -->
+        <img src="SVG/bungabawah.png" alt="Bunga Atas" class="absolute top-0 left-0 w-full h-auto z-10 transform rotate-180 pointer-events-none">
+
+        <div class="container mx-auto px-4 z-10 relative">
+            <div class="text-center mb-12 mt-10" data-aos="fade-up">
+                <h2 class="font-dancing text-4xl sm:text-5xl md:text-6xl text-[#5A7E96] mb-4">Our Spesial Day</h2>
+                <p class="text-[#5A7E96] text-xs sm:text-sm md:text-base font-light max-w-md mx-auto leading-relaxed px-4">
+                    Tanpa mengurangi rasa hormat kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami
+                </p>
+            </div>
+            
+            <div class="flex flex-col items-center gap-6 max-w-lg mx-auto">
+                <!-- Mempelai Wanita -->
+                <div class="text-center relative w-full" data-aos="fade-up">
+                    <div class="relative mb-6 w-48 sm:w-56 h-72 sm:h-80 mx-auto">
+                        <div class="w-full h-full rounded-[100px] overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.3)] border-[3px] border-[#1c2833] relative z-10">
+                            <img src="wanita.svg" alt="Adiba" class="w-full h-full object-cover">
+                        </div>
+                        <img src="SVG/tengahbawah.png" alt="Flower Base" class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 w-72 sm:w-80 max-w-none z-20 pointer-events-none">
+                    </div>
+                    <h3 class="font-dancing text-3xl sm:text-4xl text-[#5A7E96] mb-2 mt-4">Adiba Nur Amani</h3>
+                    <p class="text-[#5A7E96] mb-1 text-sm font-light">Putri Pertama</p>
+                    <p class="text-[#5A7E96] mb-4 text-sm font-light">Bapak Anas & Ibu Kholifah</p>
+                    <a href="#" class="inline-flex justify-center items-center w-8 h-8 rounded-full bg-[#5A7E96] text-white hover:bg-[#43647A] transition-colors shadow-md">
+                        <i class="fab fa-instagram text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Separator -->
+                <div class="flex items-center justify-center w-full my-4" data-aos="zoom-in">
+                    <div class="h-[1px] bg-[#5A7E96] w-24 sm:w-32 opacity-50"></div>
+                    <span class="font-dancing text-5xl text-[#5A7E96] mx-6 mb-2">&</span>
+                    <div class="h-[1px] bg-[#5A7E96] w-24 sm:w-32 opacity-50"></div>
+                </div>
+                
+                <!-- Mempelai Pria -->
+                <div class="text-center relative w-full" data-aos="fade-up">
+                    <div class="relative mb-6 w-48 sm:w-56 h-72 sm:h-80 mx-auto">
+                        <div class="w-full h-full rounded-[100px] overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.3)] border-[3px] border-[#1c2833] relative z-10">
+                            <img src="pria.svg" alt="Nabil" class="w-full h-full object-cover">
+                        </div>
+                        <img src="SVG/tengahbawah.png" alt="Flower Base" class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 w-72 sm:w-80 max-w-none z-20 pointer-events-none">
+                    </div>
+                    <h3 class="font-dancing text-3xl sm:text-4xl text-[#5A7E96] mb-2 mt-4">Nabil Fahmi Rizq</h3>
+                    <p class="text-[#5A7E96] mb-1 text-sm font-light">Putra Pertama</p>
+                    <p class="text-[#5A7E96] mb-4 text-sm font-light">Bapak M. Dawam & Ibu Dewi Sudarwati</p>
+                    <a href="#" class="inline-flex justify-center items-center w-8 h-8 rounded-full bg-[#5A7E96] text-white hover:bg-[#43647A] transition-colors shadow-md">
+                        <i class="fab fa-instagram text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Countdown -->
+    <section id="countdown-section" class="relative py-24 sm:py-32 overflow-hidden shadow-2xl">
+        <!-- Background Image with Blue Tint -->
+        <div class="absolute inset-0">
+            <img src="SVG/fotocover.jpg" alt="Background Countdown" class="w-full h-full object-cover">
+            <!-- Blue Tint Overlay matching the screenshot -->
+            <div class="absolute inset-0 bg-[#2A4356] bg-opacity-70 mix-blend-multiply"></div>
+            <div class="absolute inset-0 bg-[#3A6B8D] bg-opacity-60"></div>
+        </div>
+        
+        <!-- Content -->
+        <div class="relative z-10 px-4 text-center" data-aos="zoom-in" data-aos-duration="1000">
+            <h2 class="font-dancing text-4xl sm:text-5xl md:text-6xl text-white mb-10 sm:mb-12">Save The Date</h2>
+            
+            <div class="flex justify-center items-center gap-2 sm:gap-8 md:gap-16">
+                <div class="text-center w-20 sm:w-24">
+                    <span id="days" class="block font-serif tabular-nums text-4xl sm:text-5xl md:text-6xl text-white italic mb-1 sm:mb-3">00</span>
+                    <span class="block text-white text-sm sm:text-lg md:text-xl font-serif">Hari</span>
+                </div>
+                <div class="text-center w-20 sm:w-24">
+                    <span id="hours" class="block font-serif tabular-nums text-4xl sm:text-5xl md:text-6xl text-white italic mb-1 sm:mb-3">00</span>
+                    <span class="block text-white text-sm sm:text-lg md:text-xl font-serif">Jam</span>
+                </div>
+                <div class="text-center w-20 sm:w-24">
+                    <span id="minutes" class="block font-serif tabular-nums text-4xl sm:text-5xl md:text-6xl text-white italic mb-1 sm:mb-3">00</span>
+                    <span class="block text-white text-sm sm:text-lg md:text-xl font-serif">Menit</span>
+                </div>
+                <div class="text-center w-20 sm:w-24">
+                    <span id="seconds" class="block font-serif tabular-nums text-4xl sm:text-5xl md:text-6xl text-white italic mb-1 sm:mb-3">00</span>
+                    <span class="block text-white text-sm sm:text-lg md:text-xl font-serif">Detik</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Acara (Events) -->
+    <section id="events" class="py-20 bg-[#5A7E96] relative overflow-hidden">
+        <div class="container mx-auto px-4 z-10 relative">
+            
+            <!-- Card Akad Nikah -->
+            <div class="relative rounded-[2rem] overflow-hidden shadow-2xl max-w-sm sm:max-w-md mx-auto p-8 sm:p-10 mb-10 text-center text-[#4A7C9D]" data-aos="fade-up">
+                <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+                
+                <div class="relative z-10">
+                    <h3 class="font-dancing text-4xl sm:text-5xl mb-6">Akad Nikah</h3>
+                    <p class="font-serif text-sm sm:text-base mb-1">Minggu</p>
+                    <p class="font-serif text-5xl sm:text-6xl mb-2 text-[#3A6B8D]">10</p>
+                    <p class="font-serif text-sm sm:text-base mb-3">May 2026</p>
+                    <p class="text-xs sm:text-sm font-serif mb-6">Pukul : 08:00 WIB</p>
+                    
+                    <div class="flex items-center justify-center w-full mb-6">
+                        <div class="h-[1px] bg-[#4A7C9D] flex-grow opacity-40"></div>
+                        <i class="fas fa-map-marker-alt mx-4 text-lg"></i>
+                        <div class="h-[1px] bg-[#4A7C9D] flex-grow opacity-40"></div>
+                    </div>
+                    
+                    <p class="text-xs sm:text-sm font-bold mb-1">Tempat : Kediaman Mempelai Wanita</p>
+                    <p class="text-[10px] sm:text-xs">Ds Pagu, Wates, Kediri, Jawa Timur</p>
+                </div>
+            </div>
+
+            <!-- Card Resepsi -->
+            <div class="relative rounded-[2rem] overflow-hidden shadow-2xl max-w-sm sm:max-w-md mx-auto p-8 sm:p-10 mb-10 text-center text-[#4A7C9D]" data-aos="fade-up" data-aos-delay="100">
+                <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+                
+                <div class="relative z-10">
+                    <h3 class="font-dancing text-4xl sm:text-5xl mb-6">Resepsi</h3>
+                    <p class="font-serif text-sm sm:text-base mb-1">Minggu</p>
+                    <p class="font-serif text-5xl sm:text-6xl mb-2 text-[#3A6B8D]">10</p>
+                    <p class="font-serif text-sm sm:text-base mb-3">May 2026</p>
+                    <p class="text-xs sm:text-sm font-serif mb-6">Pukul : 10:00 WIB - Selesai</p>
+                    
+                    <div class="flex items-center justify-center w-full mb-6">
+                        <div class="h-[1px] bg-[#4A7C9D] flex-grow opacity-40"></div>
+                        <i class="fas fa-map-marker-alt mx-4 text-lg"></i>
+                        <div class="h-[1px] bg-[#4A7C9D] flex-grow opacity-40"></div>
+                    </div>
+                    
+                    <p class="text-xs sm:text-sm font-bold mb-1">Tempat : Kediaman Mempelai Wanita</p>
+                    <p class="text-[10px] sm:text-xs">Ds Pagu, Wates, Kediri, Jawa Timur</p>
+                </div>
+            </div>
+
+            <!-- Card Live Streaming -->
+            <div class="relative rounded-[2rem] overflow-hidden shadow-2xl max-w-sm sm:max-w-md mx-auto p-8 sm:p-10 text-center text-[#4A7C9D]" data-aos="fade-up" data-aos-delay="200">
+                <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+                
+                <div class="relative z-10">
+                    <h3 class="font-dancing text-4xl sm:text-5xl mb-4">Live Streaming</h3>
+                    <p class="text-xs sm:text-sm font-light mb-6 leading-relaxed">
+                        Kami mengundang Bapak/Ibu/Saudara/i untuk menyaksikan pernikahan kami secara virtual yang disiarkan langsung melalui media sosial di bawah ini :
+                    </p>
+                    <p class="font-serif text-sm sm:text-base mb-2">Minggu, 10 May 2026</p>
+                    <p class="text-xs sm:text-sm font-serif mb-8">Pukul : 10:00 WIB</p>
+                    
+                    <a href="#" class="inline-block bg-[#4A7C9D] hover:bg-[#3A6B8D] text-white px-8 py-2.5 rounded-full text-xs sm:text-sm transition-colors shadow-md font-medium tracking-wide">
+                        Klik Disini
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="story" class="py-20 relative overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        
+        <div class="container mx-auto px-4 z-10 relative" data-aos="fade-up" data-aos-duration="1000">
+            <!-- Card Wrapper -->
+            <div class="max-w-2xl mx-auto bg-[#5A7E96] rounded-[2rem] shadow-2xl p-6 sm:p-10 text-white">
+                <!-- Title -->
+                <h2 class="font-serif text-4xl sm:text-5xl text-center mb-8 font-medium tracking-wide">Love Story</h2>
+                
+                <!-- Photo -->
+                <div class="w-full h-56 sm:h-80 rounded-2xl overflow-hidden shadow-lg mb-10">
+                    <img src="SVG/fotocover.jpg" alt="Love Story" class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Stories -->
+                <div class="space-y-8">
+                    <!-- Awal Cerita -->
+                    <div data-aos="fade-right">
+                        <h3 class="font-serif text-2xl sm:text-3xl mb-3">Awal Cerita</h3>
+                        <p class="text-sm sm:text-base font-light leading-relaxed opacity-90 text-justify">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit
+                        </p>
+                    </div>
+                    
+                    <!-- Lamaran -->
+                    <div data-aos="fade-right" data-aos-delay="100">
+                        <h3 class="font-serif text-2xl sm:text-3xl mb-3">Lamaran</h3>
+                        <p class="text-sm sm:text-base font-light leading-relaxed opacity-90 text-justify">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit
+                        </p>
+                    </div>
+                    
+                    <!-- Pernikahan -->
+                    <div data-aos="fade-right" data-aos-delay="200">
+                        <h3 class="font-serif text-2xl sm:text-3xl mb-3">Pernikahan</h3>
+                        <p class="text-sm sm:text-base font-light leading-relaxed opacity-90 text-justify">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="galery" class="py-20 relative overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        
+        <div class="container mx-auto z-10 relative">
+            <!-- Header Title -->
+            <div class="flex items-center mb-12 max-w-3xl mx-auto" data-aos="fade-left">
+                <div class="h-[1px] bg-[#5A7E96] opacity-40 flex-grow mr-6 ml-4 sm:ml-10"></div>
+                <div class="text-right pr-4 sm:pr-10">
+                    <h2 class="font-serif text-4xl sm:text-5xl text-[#5A7E96] tracking-wide relative z-10">Gallery</h2>
+                    <h3 class="font-dancing text-3xl sm:text-4xl text-[#5A7E96] relative z-10 -mt-2">Our Moment</h3>
+                </div>
+            </div>
+
+            <!-- Image Grid -->
+            <div class="grid grid-cols-2 gap-4 sm:gap-6 max-w-sm sm:max-w-2xl mx-auto px-4">
+                <div class="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="SVG/fotocover.jpg" alt="Gallery 1" class="w-full h-full object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="SVG/fotocover.jpg" alt="Gallery 2" class="w-full h-full object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="SVG/fotocover.jpg" alt="Gallery 3" class="w-full h-full object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="SVG/fotocover.jpg" alt="Gallery 4" class="w-full h-full object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="SVG/fotocover.jpg" alt="Gallery 5" class="w-full h-full object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="SVG/fotocover.jpg" alt="Gallery 6" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Ucapan dan Doa -->
+    <section id="rsvp" class="relative overflow-hidden pb-20">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        
+        <!-- Header (Blue Curved) -->
+        <div class="relative z-10 w-full bg-[#4A7C9D] pt-20 pb-16 sm:pb-24 rounded-b-[40%] sm:rounded-b-[50%] shadow-lg mb-12 flex flex-col items-center justify-center">
+            <div class="text-center relative">
+                <h2 class="font-serif text-5xl sm:text-6xl text-white tracking-wide relative z-10">Ucapan</h2>
+                <h3 class="font-dancing text-4xl sm:text-5xl text-white absolute -bottom-6 -right-8 sm:-bottom-8 sm:-right-10 z-20 transform -rotate-3">Sesuatu</h3>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-md mx-auto">
+                
+                <p class="text-center text-[#4A7C9D] font-medium mb-6">2 Comments</p>
+                
+                <!-- Status Kehadiran -->
+                <div class="flex justify-center items-center gap-4 sm:gap-6 mb-8">
+                    <div class="bg-[#dcfce7] rounded-2xl px-6 sm:px-8 py-4 text-center shadow-sm w-32 sm:w-40">
+                        <span class="block text-[#166534] font-medium text-lg sm:text-xl">1</span>
+                        <span class="block text-[#166534] text-sm sm:text-base font-medium">Hadir</span>
+                    </div>
+                    <div class="bg-[#ffcbcb] rounded-2xl px-6 sm:px-8 py-4 text-center shadow-sm w-32 sm:w-40">
+                        <span class="block text-[#dc2626] font-medium text-lg sm:text-xl">1</span>
+                        <span class="block text-[#dc2626] text-sm sm:text-base font-medium">Tidak Hadir</span>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <form class="space-y-4 mb-10">
+                    <input type="text" placeholder="Nama" class="w-full px-5 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-[#4A7C9D] shadow-sm text-sm sm:text-base text-gray-700 placeholder-gray-400">
+                    <textarea rows="3" placeholder="Ucapan" class="w-full px-5 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-[#4A7C9D] shadow-sm text-sm sm:text-base text-gray-700 placeholder-gray-400"></textarea>
+                    <input type="text" placeholder="Konfirmasi kehadiran" class="w-full px-5 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-[#4A7C9D] shadow-sm text-sm sm:text-base text-gray-700 placeholder-gray-400">
+                    <button type="submit" class="w-full bg-[#4A7C9D] text-white py-3 rounded-xl font-medium text-lg shadow-md hover:bg-[#3A6B8D] transition-colors mt-2">Kirim</button>
+                </form>
+                
+                <!-- Comments List -->
+                <div class="space-y-6">
+                    <!-- Comment 1 -->
+                    <div data-aos="fade-up">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="font-bold text-[#4A7C9D] text-sm sm:text-base">Diana</span>
+                            <i class="fas fa-certificate text-green-600 text-sm"></i>
+                        </div>
+                        <p class="text-[#4A7C9D] text-sm sm:text-base mb-1">Selamat ya..</p>
+                        <div class="flex items-center text-[10px] sm:text-xs text-[#4A7C9D]/80">
+                            <i class="far fa-clock mr-1"></i>
+                            <span>3 minggu yang lalu</span>
+                            <button class="font-bold ml-2 hover:underline text-[#4A7C9D]">Reply</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Comment 2 -->
+                    <div data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="font-bold text-[#4A7C9D] text-sm sm:text-base">Adi</span>
+                            <i class="fas fa-certificate text-red-600 text-sm"></i>
+                        </div>
+                        <p class="text-[#4A7C9D] text-sm sm:text-base mb-1">Semoga lancar sampai hari H.</p>
+                        <div class="flex items-center text-[10px] sm:text-xs text-[#4A7C9D]/80">
+                            <i class="far fa-clock mr-1"></i>
+                            <span>3 minggu yang lalu</span>
+                            <button class="font-bold ml-2 hover:underline text-[#4A7C9D]">Reply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Transfer Section -->
+    <section id="gift" class="py-20 relative overflow-hidden bg-[#5A7E96]">
+        <!-- Ornaments -->
+        <img src="SVG/pohonornament.png" alt="Ornamen" class="absolute bottom-0 left-0 w-full h-auto opacity-30 z-0 pointer-events-none">
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-dancing text-5xl sm:text-6xl text-white mb-4">Transfer Hadiah</h2>
+                <div class="w-24 h-1 bg-white/50 mx-auto mb-6"></div>
+                <p class="text-white text-sm sm:text-base max-w-2xl mx-auto font-light leading-relaxed">
+                    Doa restu Anda adalah hadiah yang sangat berarti bagi kami. Namun jika ingin memberikan hadiah, 
+                    Anda dapat mengirimkannya melalui:
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Bank Account 1 -->
+                    <div class="bg-white rounded-3xl shadow-2xl p-8 transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-right">
+                        <div class="text-center">
+                            <div class="bg-[#4A7C9D] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 shadow-md">
+                                <i class="fas fa-university text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-serif text-2xl text-[#4A7C9D] mb-6">Bank BCA</h3>
+                            <div class="space-y-3">
+                                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                                    <p class="text-xs text-slate-500 mb-1">Nama Penerima</p>
+                                    <p class="font-medium text-[#4A7C9D] text-lg">Adiba Nur Amani</p>
+                                </div>
+                                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                                    <p class="text-xs text-slate-500 mb-1">Nomor Rekening</p>
+                                    <p class="font-medium text-[#4A7C9D] text-lg tracking-widest">1234567890</p>
+                                </div>
+                            </div>
+                            <button onclick="copyToClipboard('1234567890')" class="mt-6 bg-[#4A7C9D] hover:bg-[#3A6B8D] text-white px-8 py-2.5 rounded-full transition-colors duration-300 shadow-md text-sm font-medium tracking-wide">
+                                <i class="fas fa-copy mr-2"></i>Salin Nomor
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bank Account 2 -->
+                    <div class="bg-white rounded-3xl shadow-2xl p-8 transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-left">
+                        <div class="text-center">
+                            <div class="bg-[#4A7C9D] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 shadow-md">
+                                <i class="fas fa-university text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-serif text-2xl text-[#4A7C9D] mb-6">Bank Mandiri</h3>
+                            <div class="space-y-3">
+                                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                                    <p class="text-xs text-slate-500 mb-1">Nama Penerima</p>
+                                    <p class="font-medium text-[#4A7C9D] text-lg">Nabil Fahmi Rizq</p>
+                                </div>
+                                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                                    <p class="text-xs text-slate-500 mb-1">Nomor Rekening</p>
+                                    <p class="font-medium text-[#4A7C9D] text-lg tracking-widest">0987654321</p>
+                                </div>
+                            </div>
+                            <button onclick="copyToClipboard('0987654321')" class="mt-6 bg-[#4A7C9D] hover:bg-[#3A6B8D] text-white px-8 py-2.5 rounded-full transition-colors duration-300 shadow-md text-sm font-medium tracking-wide">
+                                <i class="fas fa-copy mr-2"></i>Salin Nomor
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Kirim Hadiah -->
+                <div class="text-center mt-12 mb-10" data-aos="fade-up">
+                    <div class="bg-white rounded-3xl shadow-2xl p-8 border border-white/50 inline-block w-full max-w-sm relative overflow-hidden">
+                        <!-- subtle texture -->
+                        <div class="absolute inset-0 bg-[url('SVG/background.png')] bg-cover opacity-30 pointer-events-none z-0"></div>
+                        <div class="relative z-10">
+                            <i class="fas fa-gift text-[#4A7C9D] text-3xl mb-4"></i>
+                            <h3 class="font-serif text-[#4A7C9D] text-2xl mb-6">Kirim Hadiah</h3>
+                            <div class="space-y-4 text-left bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                                <div>
+                                    <p class="text-xs text-slate-500 mb-1">Nama Penerima</p>
+                                    <p class="font-medium text-[#4A7C9D]">Adiba Nur Amani</p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 mb-1">No. HP / WhatsApp</p>
+                                    <p class="font-medium text-[#4A7C9D]">0812-3456-7890</p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 mb-1">Alamat</p>
+                                    <p class="font-medium text-[#4A7C9D] text-sm leading-relaxed">Ds Pagu, Wates, Kediri, Jawa Timur</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="relative pt-0 pb-12 overflow-hidden bg-white">
+        <!-- Texture Background starting lower down -->
+        <div class="absolute inset-x-0 bottom-0 top-[30vh] sm:top-[40vh] bg-[url('SVG/background.png')] bg-cover bg-center bg-no-repeat z-0"></div>
+        
+        <!-- Top Image with Fade to Solid White -->
+        <div class="relative w-full h-[60vh] sm:h-[70vh] z-10">
+            <img src="SVG/Thanksfoto.jpeg" alt="Foto pasangan" class="w-full h-full object-cover object-top" />
+            <!-- Heavy Gradient Overlays fading from solid white at the bottom to transparent upwards -->
+            <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-white via-white/80 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-white via-white/50 to-transparent"></div>
+            <!-- Solid white strip at the very bottom edge to ensure no 1px sharp cutoffs -->
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-white"></div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="relative container mx-auto px-4 -mt-20 sm:-mt-24 z-20">
+            <!-- Smooth gradient background behind the text to transition from solid white into the cloud texture -->
+            <div class="absolute inset-x-0 top-0 h-[300px] sm:h-[400px] bg-gradient-to-b from-white via-white/80 to-transparent -z-10"></div>
+            
+            <div class="max-w-3xl mx-auto text-center space-y-4 sm:space-y-6 relative z-10" data-aos="fade-up">
+                <p class="text-[#4A7C9D] text-sm sm:text-base font-serif leading-relaxed px-2 sm:px-4">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Atas kehadiran dan doa restunya, kami mengucapkan terima kasih.
+                </p>
+                <p class="text-[#4A7C9D] font-bold font-serif text-base sm:text-lg pt-4 sm:pt-8">Kami yang berbahagia</p>
+                <h3 class="font-dancing text-6xl sm:text-7xl text-[#4A7C9D] py-2 sm:py-4">Adiba & Nabil</h3>
+            </div>
+            
+            <div class="mt-16 sm:mt-24 text-center relative z-10" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex flex-col items-center justify-center mb-6" aria-label="Nanda Invitation">
+                    <!-- Apply filter to make the logo blue (#4A7C9D) -->
+                    <img src="SVG/nanda-logo.svg" alt="Nanda Invitation Logo" class="w-12 h-auto mb-2 opacity-90" style="filter: brightness(0) saturate(100%) invert(42%) sepia(12%) saturate(2256%) hue-rotate(159deg) brightness(96%) contrast(85%);" />
+                    <p class="text-[#4A7C9D] text-xs sm:text-sm font-medium">Design by Nanda Invitation</p>
+                </div>
+                
+                <!-- Social Buttons -->
+                <div class="flex justify-center items-center gap-4 pb-4">
+                    <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-md text-[#4A7C9D] hover:scale-110 transition-transform">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-md text-[#4A7C9D] hover:scale-110 transition-transform">
+                        <i class="fas fa-globe text-xl"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-md text-[#4A7C9D] hover:scale-110 transition-transform">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Floating Music Player -->
+    <div class="fixed bottom-20 right-6 z-50">
+        <button id="musicToggle" class="bg-amber-500 hover:bg-amber-600 text-white w-14 h-14 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Set the date we're counting down to
+        var countDownDate = new Date("Aug 16, 2026 00:00:00").getTime();
+
+        // Update the count down every 1 second
+        var x = setInterval(function() {
+
+            // Get today's date and time
+            var now = new Date().getTime();
+
+            // Find the distance between now and the count down date
+            var distance = countDownDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Display the result in the element with id="countdown"
+            document.getElementById("days").innerHTML = days;
+            document.getElementById("hours").innerHTML = hours;
+            document.getElementById("minutes").innerHTML = minutes;
+            document.getElementById("seconds").innerHTML = seconds;
+
+            // If the count down is finished, write some text 
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "<div class='col-span-4 text-center text-xl'>The Wedding Day is Here!</div>";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,1129 @@
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Force Mobile-Only Layout */
+html {
+    max-width: 480px !important;
+    margin: 0 auto !important;
+    overflow-x: hidden !important;
+}
+
+body {
+    max-width: 480px !important;
+    margin: 0 auto !important;
+    overflow-x: hidden !important;
+    position: relative !important;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Ensure all sections stay within mobile width */
+section {
+    max-width: 480px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+}
+
+.container {
+    max-width: 480px !important;
+    margin: 0 auto !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    width: 100% !important;
+}
+
+/* Force all elements to stay within mobile bounds */
+* {
+    max-width: 480px !important;
+}
+
+/* Exception for small elements that should not be constrained */
+i, span, button, input, textarea, select, img, svg {
+    max-width: none !important;
+}
+
+/* Ensure images don't exceed container */
+img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* Force mobile-first approach for all breakpoints */
+@media (min-width: 640px) {
+    .sm\\:text-lg { font-size: 1rem !important; }
+    .sm\\:text-xl { font-size: 1.125rem !important; }
+    .sm\\:text-2xl { font-size: 1.25rem !important; }
+    .sm\\:grid-cols-2 { grid-template-columns: repeat(1, minmax(0, 1fr)) !important; }
+    .sm\\:flex-row { flex-direction: column !important; }
+}
+
+/* Scroll Lock and Invitation Opening Animation */
+body.scroll-locked {
+    overflow: hidden !important;
+    height: 100vh !important;
+}
+
+/* Hide all sections except cover initially */
+.invitation-section {
+    transform: translateY(100vh) scale(0.95) !important;
+    opacity: 0 !important;
+    filter: blur(5px) !important;
+    transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    pointer-events: none !important;
+    will-change: transform, opacity, filter !important;
+}
+
+/* Show sections when invitation is opened */
+body.invitation-opened .invitation-section {
+    transform: translateY(0) scale(1) !important;
+    opacity: 1 !important;
+    filter: blur(0px) !important;
+    pointer-events: auto !important;
+}
+
+/* Enhanced stagger animation for sections with smoother timing */
+body.invitation-opened .invitation-section:nth-child(2) { 
+    transition-delay: 0.15s !important; 
+    transition-duration: 1.0s !important;
+}
+body.invitation-opened .invitation-section:nth-child(3) { 
+    transition-delay: 0.25s !important; 
+    transition-duration: 1.1s !important;
+}
+body.invitation-opened .invitation-section:nth-child(4) { 
+    transition-delay: 0.35s !important; 
+    transition-duration: 1.2s !important;
+}
+body.invitation-opened .invitation-section:nth-child(5) { 
+    transition-delay: 0.45s !important; 
+    transition-duration: 1.3s !important;
+}
+body.invitation-opened .invitation-section:nth-child(6) { 
+    transition-delay: 0.55s !important; 
+    transition-duration: 1.4s !important;
+}
+body.invitation-opened .invitation-section:nth-child(7) { 
+    transition-delay: 0.65s !important; 
+    transition-duration: 1.5s !important;
+}
+body.invitation-opened .invitation-section:nth-child(8) { 
+    transition-delay: 0.75s !important; 
+    transition-duration: 1.6s !important;
+}
+
+/* Enhanced button animation when clicked */
+.open-button {
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    transform-origin: center !important;
+}
+
+.open-button:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3) !important;
+}
+
+.open-button.clicked {
+    transform: scale(0.9) rotateY(180deg) !important;
+    opacity: 0 !important;
+    filter: blur(3px) !important;
+    pointer-events: none !important;
+}
+
+/* Add smooth entrance animation for cover section */
+#cover {
+    animation: coverEntrance 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+@keyframes coverEntrance {
+    0% {
+        transform: scale(1.1) !important;
+        opacity: 0 !important;
+        filter: blur(10px) !important;
+    }
+    100% {
+        transform: scale(1) !important;
+        opacity: 1 !important;
+        filter: blur(0px) !important;
+    }
+}
+
+/* Add shake animation for cover when button is clicked */
+@keyframes coverShake {
+    0%, 100% {
+        transform: translateX(0) !important;
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-2px) !important;
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(2px) !important;
+    }
+}
+
+/* Ripple animation for button click effect */
+@keyframes rippleAnimation {
+    0% {
+        transform: scale(0) !important;
+        opacity: 1 !important;
+    }
+    100% {
+        transform: scale(4) !important;
+        opacity: 0 !important;
+    }
+}
+
+/* Add subtle parallax effect for background elements */
+.floating {
+    animation: floatingEnhanced 6s ease-in-out infinite !important;
+}
+
+@keyframes floatingEnhanced {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg) !important;
+    }
+    25% {
+        transform: translateY(-10px) rotate(2deg) !important;
+    }
+    50% {
+        transform: translateY(-5px) rotate(0deg) !important;
+    }
+    75% {
+        transform: translateY(-15px) rotate(-2deg) !important;
+    }
+}
+
+/* Enhanced section reveal animations */
+.invitation-section {
+    backface-visibility: hidden !important;
+    perspective: 1000px !important;
+}
+
+/* Add smooth transitions for all interactive elements */
+* {
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+}
+
+/* Optimize performance for animations */
+.invitation-section,
+.open-button,
+#cover {
+    transform: translateZ(0) !important;
+    will-change: transform, opacity, filter !important;
+}
+
+/* Cover section should always be visible */
+#cover {
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+/* Smooth scroll behavior when unlocked */
+body.invitation-opened {
+    scroll-behavior: smooth !important;
+}
+
+/* Desktop Background for Mobile-Only Layout */
+@media (min-width: 481px) {
+    html {
+        background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%) !important;
+        min-height: 100vh !important;
+        padding: 20px 0 !important;
+    }
+    
+    body {
+        background: white !important;
+        border-radius: 20px !important;
+        box-shadow: 0 20px 60px rgba(236, 72, 153, 0.15) !important;
+        margin: 20px auto !important;
+        position: relative !important;
+    }
+}
+
+/* Override any responsive classes that might expand beyond mobile */
+@media (min-width: 768px) {
+    html, body, section, .container {
+        max-width: 480px !important;
+    }
+    
+    /* Force mobile text sizes even on desktop */
+    .md\:text-8xl {
+        font-size: 3.5rem !important;
+    }
+    
+    .md\:text-xl {
+        font-size: 1.125rem !important;
+    }
+    
+    .md\:text-2xl {
+        font-size: 1.25rem !important;
+    }
+    
+    .md\:text-3xl {
+        font-size: 1.5rem !important;
+    }
+    
+    .md\:text-4xl {
+        font-size: 1.875rem !important;
+    }
+    
+    .md\:text-5xl {
+        font-size: 2.25rem !important;
+    }
+    
+    .md\:text-6xl {
+        font-size: 2.5rem !important;
+    }
+    
+    /* Force mobile grid layouts */
+    .md\:grid-cols-2 {
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+    
+    .md\:grid-cols-3 {
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+    
+    .md\:grid-cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+    
+    /* Force mobile flexbox layouts */
+    .md\:flex-row {
+        flex-direction: column !important;
+    }
+    
+    .md\:space-x-8 > :not([hidden]) ~ :not([hidden]) {
+        margin-left: 0 !important;
+        margin-top: 1rem !important;
+    }
+    
+    .md\:space-x-6 > :not([hidden]) ~ :not([hidden]) {
+        margin-left: 0 !important;
+        margin-top: 1rem !important;
+    }
+    
+    /* Force mobile padding and margins */
+    .md\:px-8 {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    
+    .md\:py-8 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+    
+    .md\:mb-8 {
+        margin-bottom: 2rem !important;
+    }
+    
+    .md\:mt-8 {
+        margin-top: 2rem !important;
+    }
+}
+
+.font-dancing { 
+    font-family: 'Dancing Script', cursive; 
+}
+
+.font-poppins { 
+    font-family: 'Poppins', sans-serif; 
+}
+
+/* Custom Gradients with Textures */
+.bg-gradient-light-blue {
+    background: linear-gradient(135deg, #fef7e0 0%, #fde68a 50%, #f59e0b 100%);
+}
+
+.bg-gradient-blue-soft {
+    background: linear-gradient(45deg, #fffbeb 0%, #fef3c7 100%);
+}
+
+.bg-gradient-gold-soft {
+    background: linear-gradient(45deg, #fffbeb 0%, #fef3c7 100%);
+}
+
+/* Section Background Textures and Patterns */
+
+/* Header/Cover Section - Soft Cream Background */
+.header-texture {
+    background-color: #E7E2CB;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.header-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Event Details Section - Pink Pastel Background */
+.event-texture {
+    background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+    position: relative;
+}
+
+.event-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Couple Section - Pink Floral Watercolor Background */
+.couple-texture {
+    background-color: #E7E2CB;
+    position: relative;
+}
+
+.couple-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Love Story Section - Pink Floral Watercolor Background */
+.story-texture {
+    background-color: #3B0800; 
+    position: relative;
+}
+
+/* Gift Section - Pink Floral Watercolor Background */
+.gift-texture {
+    background-color: #E7E2CB;
+    position: relative;
+}
+
+.gift-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Photo Gallery Section - Pink Floral Watercolor Background */
+.gallery-texture {
+    background-image: url('Pink Floral Watercolor Background Flyer .png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.gallery-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Wishes Section - Pink Pastel Background */
+.wishes-texture {
+    background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+    position: relative;
+}
+
+.wishes-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Greeting Section - Pink Floral Watercolor Background */
+.greeting-texture {
+    background-color: #E7E2CB;
+    position: relative;
+}
+
+.greeting-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Story Cards Styling */
+.story-card {
+    transform: translateY(30px) scale(0.95);
+    opacity: 0.7;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.story-card:hover {
+    transform: translateY(-5px) scale(1.02) !important;
+    opacity: 1 !important;
+}
+
+/* Story Progress Line */
+#story-progress-line {
+    background: #f59e0b;
+    transition: height 0.3s ease;
+    border-radius: 1px;
+}
+
+/* Story Card Glow Effects */
+.story-card-glow {
+    box-shadow: 
+        0 0 20px rgba(245, 158, 11, 0.3),
+        0 4px 15px rgba(0, 0, 0, 0.1),
+        inset 0 0 0 1px rgba(245, 158, 11, 0.2);
+    animation: cardGlow 3s ease-in-out infinite alternate;
+    transition: all 0.3s ease;
+}
+
+.story-card-glow:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 
+        0 0 30px rgba(245, 158, 11, 0.5),
+        0 8px 25px rgba(0, 0, 0, 0.15),
+        inset 0 0 0 2px rgba(245, 158, 11, 0.3);
+}
+
+.story-card-glow-pink {
+    box-shadow: 
+        0 0 20px rgba(244, 114, 182, 0.3),
+        0 4px 15px rgba(0, 0, 0, 0.1),
+        inset 0 0 0 1px rgba(244, 114, 182, 0.2);
+    animation: cardGlowPink 3s ease-in-out infinite alternate;
+    transition: all 0.3s ease;
+}
+
+.story-card-glow-pink:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 
+        0 0 30px rgba(244, 114, 182, 0.5),
+        0 8px 25px rgba(0, 0, 0, 0.15),
+        inset 0 0 0 2px rgba(244, 114, 182, 0.3);
+}
+
+@keyframes cardGlow {
+    0% { 
+        box-shadow: 
+            0 0 15px rgba(245, 158, 11, 0.2),
+            0 4px 15px rgba(0, 0, 0, 0.1),
+            inset 0 0 0 1px rgba(245, 158, 11, 0.1);
+    }
+    100% { 
+        box-shadow: 
+            0 0 25px rgba(245, 158, 11, 0.4),
+            0 4px 15px rgba(0, 0, 0, 0.1),
+            inset 0 0 0 1px rgba(245, 158, 11, 0.3);
+    }
+}
+
+@keyframes cardGlowPink {
+    0% { 
+        box-shadow: 
+            0 0 15px rgba(244, 114, 182, 0.2),
+            0 4px 15px rgba(0, 0, 0, 0.1),
+            inset 0 0 0 1px rgba(244, 114, 182, 0.1);
+    }
+    100% { 
+        box-shadow: 
+            0 0 25px rgba(244, 114, 182, 0.4),
+            0 4px 15px rgba(0, 0, 0, 0.1),
+            inset 0 0 0 1px rgba(244, 114, 182, 0.3);
+    }
+}
+
+/* Connection Points Animation */
+.story-card .absolute.left-1\/2 {
+    transition: all 0.3s ease;
+    background-color: #d1d5db; /* gray-300 default */
+}
+
+.story-card .absolute.left-1\/2:hover {
+    transform: translateX(-50%) translateY(-50%) scale(1.3) !important;
+}
+
+/* Bottom Navigation Styles */
+#bottomNav {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(236, 72, 153, 0.1);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Hide scrollbar for navigation */
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Navigation Item Styles */
+.nav-item {
+    color: #64748b; /* slate-500 */
+    text-decoration: none;
+    position: relative;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.nav-item:hover {
+    color: #f59e0b; /* amber-500 */
+    transform: translateY(-2px);
+}
+
+.nav-item.active {
+    color: #f59e0b; /* amber-500 */
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(251, 191, 36, 0.1));
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.2);
+}
+
+.nav-item.active::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 3px;
+    background: linear-gradient(90deg, #f59e0b, #d97706);
+    border-radius: 0 0 4px 4px;
+    animation: activeIndicator 0.3s ease;
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+}
+
+@keyframes activeIndicator {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+    100% {
+        width: 20px;
+        opacity: 1;
+    }
+}
+
+/* Navigation Icon Animation */
+.nav-item i {
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover i {
+    transform: scale(1.1);
+}
+
+.nav-item.active i {
+    transform: scale(1.15);
+    color: #f59e0b; /* amber-500 */
+    text-shadow: 0 0 10px rgba(245, 158, 11, 0.3);
+}
+
+/* Responsive Navigation */
+@media (max-width: 640px) {
+    .nav-item {
+        min-width: 70px;
+        padding: 12px 8px;
+    }
+    
+    .nav-item span {
+        font-size: 10px;
+    }
+    
+    .nav-item i {
+        font-size: 16px;
+    }
+}
+
+/* Navigation Auto-scroll Animation */
+.nav-scroll-active {
+    scroll-behavior: smooth;
+}
+
+/* Hide navigation on cover section when not opened */
+body:not(.invitation-opened) #bottomNav {
+    transform: translateY(100%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+body.invitation-opened #bottomNav {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+    transition: all 0.5s ease 0.8s;
+}
+
+/* RSVP Section - Pink Floral Watercolor Background */
+.rsvp-texture {
+    background-color: #E7E2CB;
+    position: relative;
+}
+
+.rsvp-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(0.5px);
+}
+
+/* Footer Section - Pink Pastel Background */
+.footer-texture {
+    background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+    position: relative;
+}
+
+.footer-texture::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(30, 41, 59, 0.8);
+    backdrop-filter: blur(1px);
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #ec4899, #be185d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Animations */
+.floating {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% { 
+        transform: translateY(0px); 
+    }
+    50% { 
+        transform: translateY(-10px); 
+    }
+}
+
+.heart-beat {
+    animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { 
+        transform: scale(1); 
+    }
+    50% { 
+        transform: scale(1.1); 
+    }
+}
+
+/* Parallax Effect */
+.parallax {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Custom Hover Effects */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Gallery Image Hover Effects */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(236, 72, 153, 0.1);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(236, 72, 153, 0.15);
+}
+
+.gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* Form Styling */
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 2px solid #fce7f3;
+    transition: border-color 0.3s ease;
+    background: white;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #ec4899;
+    box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Button Styling */
+.btn-primary {
+    background: linear-gradient(135deg, #ec4899, #be185d);
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 0.75rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+}
+
+.btn-secondary {
+    background: white;
+    color: #ec4899;
+    border: 2px solid #ec4899;
+    padding: 0.5rem 1.5rem;
+    border-radius: 2rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-secondary:hover {
+    background: #ec4899;
+    color: white;
+    transform: translateY(-1px);
+}
+
+/* RSVP Radio Button Styling */
+.rsvp-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    border: 2px solid #fce7f3;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.rsvp-option:hover {
+    border-color: #ec4899;
+    background: #fdf2f8;
+}
+
+.rsvp-option.active {
+    border-color: #ec4899;
+    background: #fce7f3;
+}
+
+/* Timeline Styling */
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(to bottom, #fce7f3, #ec4899, #fce7f3);
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2rem;
+    height: 2rem;
+    background: #ec4899;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.timeline-content {
+    background: linear-gradient(45deg, #fce7f3, #fbcfe8);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 8px 25px rgba(236, 72, 153, 0.1);
+    position: relative;
+}
+
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+}
+
+.timeline-content.left::before {
+    right: -20px;
+    border-left-color: #fce7f3;
+    transform: translateY(-50%);
+}
+
+.timeline-content.right::before {
+    left: -20px;
+    border-right-color: #fce7f3;
+    transform: translateY(-50%);
+}
+
+/* Music Player Styling */
+.music-player {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 50;
+}
+
+.music-btn {
+    width: 3.5rem;
+    height: 3.5rem;
+    background: linear-gradient(135deg, #ec4899, #be185d);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.music-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.5);
+}
+
+.music-btn.playing {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(236, 72, 153, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(236, 72, 153, 0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .timeline-line {
+        left: 2rem;
+    }
+    
+    .timeline-dot {
+        left: 2rem;
+    }
+    
+    .timeline-content {
+        margin-left: 4rem;
+        margin-right: 0;
+    }
+    
+    .timeline-content::before {
+        left: -20px;
+        border-right-color: #fce7f3;
+        border-left-color: transparent;
+    }
+    
+    .timeline-content.left::before {
+        right: auto;
+        left: -20px;
+        border-right-color: #fce7f3;
+        border-left-color: transparent;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .gallery-item.large {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    .text-gradient {
+        font-size: 3rem;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .music-player {
+        bottom: 1rem;
+        right: 1rem;
+    }
+    
+    .music-btn {
+        width: 3rem;
+        height: 3rem;
+        font-size: 1rem;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #ec4899, #be185d);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #be185d, #9d174d);
+}
+
+/* Bride SVG Animation */
+.bride-svg-container {
+    z-index: 5;
+}
+
+.bride-svg {
+    opacity: 0;
+    transform: translateY(0px) scale(0.8);
+    animation: brideAppear 2s ease-out 1.5s forwards;
+    filter: drop-shadow(0 10px 20px rgba(236, 72, 153, 0.3));
+}
+
+@keyframes brideAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.8);
+    }
+    50% {
+        opacity: 0.7;
+        transform: translateY(10px) scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Bride SVG Hover Effect */
+.bride-svg:hover {
+    transform: translateY(-5px) scale(1.05);
+    transition: all 0.3s ease-out;
+    filter: drop-shadow(0 15px 30px rgba(236, 72, 153, 0.4));
+}
+
+/* Responsive adjustments for bride SVG */
+@media (max-width: 768px) {
+    .bride-svg {
+        width: 180px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .bride-svg {
+        width: 160px !important;
+    }
+}
